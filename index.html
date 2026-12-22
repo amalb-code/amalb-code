@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amal Bahlouri — AI &amp; Automation Engineer | Full-Stack Developer</title>
+  <meta name="description"
+    content="Portfolio of Amal Bahlouri — AI &amp; Automation Engineer and Full-Stack Developer from Morocco, available for remote freelance work worldwide." />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://amalb-code.github.io/" />
+  <meta property="og:title" content="Amal Bahlouri — AI &amp; Automation Engineer | Full-Stack Developer" />
+  <meta property="og:description"
+    content="I build web applications and automate workflows with n8n and AI. Available for remote freelance work worldwide." />
+  <meta property="og:image" content="https://amalb-code.github.io/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Amal Bahlouri - AI &amp; Automation Engineer and Full-Stack Developer portfolio" />
+  <meta property="og:site_name" content="Amal Bahlouri's Portfolio" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Amal Bahlouri — AI &amp; Automation Engineer | Full-Stack Developer" />
+  <meta name="twitter:description"
+    content="I build web applications and automate workflows with n8n and AI. Available for remote freelance work worldwide." />
+  <meta name="twitter:image" content="https://amalb-code.github.io/assets/og-image.png" />
+
+  <!-- Canonical URL -->
+  <link rel="canonical" href="https://amalb-code.github.io/" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Preconnect & Preload for High Performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" href="css/styles.css" as="style" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <!-- Top Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Interactive Constellation Background -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Floating Pill Navigation (Desktop) -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-pill" aria-label="Primary navigation">
+      <a href="#hero" class="nav-brand" aria-label="Amal Bahlouri home">
+        <span class="monogram" id="nav-monogram">AB</span>
+      </a>
+
+      <div class="nav-links-wrap" id="nav-links-wrap">
+        <span class="nav-indicator" id="nav-indicator" aria-hidden="true"></span>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#successway" class="nav-link">SuccessWay</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Contact</a>
+
+        <button type="button" class="icon-btn hamburger" id="menu-toggle" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Full-Screen Mobile Overlay Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-modal="true" aria-label="Mobile navigation" hidden>
+    <div class="mobile-menu-header">
+      <span class="monogram">AB</span>
+      <button type="button" class="icon-btn" id="menu-close" aria-label="Close navigation menu">✕</button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#about" class="mobile-nav-link">About</a></li>
+      <li><a href="#services" class="mobile-nav-link">Services</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+      <li><a href="#experience" class="mobile-nav-link">Experience</a></li>
+      <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+      <li><a href="#certificates" class="mobile-nav-link">Certificates</a></li>
+      <li><a href="#successway" class="mobile-nav-link">SuccessWay</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero section" id="hero">
+      <div class="container hero-container">
+        <div class="hero-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="hero-availability">Available for freelance projects</span>
+        </div>
+
+        <div class="hero-identity">
+          <div class="hero-monogram" id="hero-monogram" aria-hidden="true">AB</div>
+          <div>
+            <h1 class="hero-name" id="hero-name">Amal Bahlouri</h1>
+            <p class="hero-title" id="hero-title">AI &amp; Automation Engineer | Full-Stack Developer</p>
+          </div>
+        </div>
+
+        <p class="hero-value hero-value-animated">
+          I build <span class="hero-highlight">AI-powered automation workflows with n8n</span> and develop <span
+            class="hero-highlight">web applications</span> to help businesses save time, reduce repetitive work and
+          improve efficiency.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View projects</a>
+          <a href="assets/CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" id="hero-cv-view">
+            View CV
+          </a>
+          <a href="#contact" class="btn btn-glow">
+            <span>Contact</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="social-row" id="hero-socials" aria-label="Social links"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section reveal" id="about">
+      <div class="container">
+        <h2 class="section-title" id="about-heading">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text" id="about-paragraphs"></div>
+          <aside class="about-facts glass-card" aria-label="Quick facts">
+            <ul class="facts-list" id="about-facts"></ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="section reveal" id="services">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <p class="section-subtitle">Practical solutions built around n8n automation, AI agents, web apps, and video
+          editing.</p>
+        <div class="grid grid-2" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="section reveal" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">Selected work from my GitHub.</p>
+        <div class="grid grid-2" id="projects-grid"></div>
+        <p class="projects-note" id="projects-note"></p>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION SECTION -->
+    <section class="section reveal" id="experience">
+      <div class="container">
+        <h2 class="section-title">Experience &amp; Education</h2>
+        <div class="timeline" id="experience-timeline">
+          <div class="timeline-progress" id="timeline-progress" aria-hidden="true"></div>
+        </div>
+
+        <h3 class="subsection-title">Education</h3>
+        <div class="grid grid-2" id="education-grid"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section class="section reveal" id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <div class="grid grid-2" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES SECTION -->
+    <section class="section reveal" id="certificates">
+      <div class="container">
+        <h2 class="section-title">Certificates</h2>
+        <div class="grid grid-2" id="certificates-grid"></div>
+      </div>
+    </section>
+
+    <!-- SUCCESSWAY (YOUTUBE) SECTION -->
+    <section class="section reveal" id="successway">
+      <div class="container">
+        <div class="youtube-header">
+          <div>
+            <div class="youtube-brand">
+              <img src="assets/images/successway.png" alt="SuccessWay logo" class="successway-logo" width="44"
+                height="44" loading="lazy" />
+              <h2 class="section-title" id="youtube-title">SuccessWay</h2>
+            </div>
+            <p class="section-subtitle" id="youtube-description"></p>
+          </div>
+          <a href="YOUR_YOUTUBE_URL" target="_blank" rel="noopener noreferrer" class="btn btn-primary"
+            id="youtube-channel-btn">
+            <svg class="yt-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z" />
+            </svg>
+            <span id="youtube-channel-btn-text">Visit SuccessWay on YouTube</span>
+          </a>
+        </div>
+        <div class="grid grid-3" id="youtube-videos-grid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section reveal" id="contact">
+      <div class="container">
+        <h2 class="section-title" id="contact-heading">Have a Project in Mind?</h2>
+        <p class="section-subtitle" id="contact-subtitle"></p>
+
+        <div class="contact-grid">
+          <div class="contact-info glass-card">
+            <h3>Direct Contact</h3>
+            <p class="contact-detail">
+              <strong>Email:</strong>
+              <a href="mailto:amal.b.work@gmail.com" id="contact-email-link">amal.b.work@gmail.com</a>
+            </p>
+          </div>
+
+          <form class="contact-form glass-card" id="contact-form" action="https://api.web3forms.com/submit"
+            method="POST" novalidate>
+            <input type="hidden" name="access_key" id="web3forms-key" value="YOUR_WEB3FORMS_ACCESS_KEY" />
+            <input type="hidden" name="subject" value="New portfolio inquiry" />
+            <input type="hidden" name="from_name" value="Portfolio Website" />
+            <!-- Honeypot spam protection -->
+            <input type="checkbox" name="botcheck" class="hidden-honeypot" tabindex="-1" autocomplete="off"
+              aria-hidden="true" />
+
+            <div class="form-grid">
+              <!-- 1. Full name (required) -->
+              <div class="form-group">
+                <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" required autocomplete="name" placeholder=""
+                  aria-describedby="name-error" />
+                <span class="field-error" id="name-error" role="alert"></span>
+              </div>
+
+              <!-- 2. Company (optional) -->
+              <div class="form-group">
+                <label for="company">Company <small class="opt">(optional)</small></label>
+                <input type="text" id="company" name="company" autocomplete="organization" placeholder="" />
+              </div>
+
+              <!-- 3. Email (required) -->
+              <div class="form-group">
+                <label for="email">Email address <span class="req" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" required autocomplete="email"
+                  placeholder="company@email.com" aria-describedby="email-error" />
+                <span class="field-error" id="email-error" role="alert"></span>
+              </div>
+
+              <!-- 4. Phone (optional) -->
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp <small class="opt">(optional)</small></label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+1 234 567 890"
+                  aria-describedby="phone-error" />
+                <span class="field-error" id="phone-error" role="alert"></span>
+              </div>
+
+              <!-- 5. City and country (required) -->
+              <div class="form-group">
+                <label for="location">City and country <span class="req" aria-hidden="true">*</span></label>
+                <input type="text" id="location" name="location" required autocomplete="off"
+                  placeholder="e.g. Toronto, Canada" aria-describedby="location-error" />
+                <span class="field-error" id="location-error" role="alert"></span>
+              </div>
+
+              <!-- 6. Service (required) -->
+              <div class="form-group">
+                <label for="service">Service needed <span class="req" aria-hidden="true">*</span></label>
+                <div class="select-wrap">
+                  <select id="service" name="service" required aria-describedby="service-error">
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="n8n Workflow Automation">n8n Workflow Automation</option>
+                    <option value="Video Editing">Video Editing</option>
+                    <option value="Bug Fixing">Bug Fixing</option>
+                    <option value="Technical Documentation">Technical Documentation</option>
+                    <option value="Web Application Development">Web Application Development</option>
+                    <option value="Other">Other</option>
+                  </select>
+                </div>
+                <span class="field-error" id="service-error" role="alert"></span>
+              </div>
+
+              <!-- 6b. Other service specification (shown only when "Other" is selected) -->
+              <div class="form-group form-full" id="other-service-group" hidden>
+                <label for="other-service">Please specify the service <span class="req"
+                    aria-hidden="true">*</span></label>
+                <input type="text" id="other-service" name="other_service" aria-describedby="other-service-error" />
+                <span class="field-error" id="other-service-error" role="alert"></span>
+              </div>
+
+              <!-- 7. Project details (required, full width) -->
+              <div class="form-group form-full">
+                <div class="label-row">
+                  <label for="message">Project details <span class="req" aria-hidden="true">*</span></label>
+                  <span class="char-counter" id="char-counter">0 / 1500</span>
+                </div>
+                <textarea id="message" name="message" rows="5" required minlength="20" maxlength="1500"
+                  placeholder="Describe your project: the problem you want to solve and the transformation you're aiming for. Mention any tools you already use and your ideal timeline."
+                  aria-describedby="message-error"></textarea>
+                <span class="field-error" id="message-error" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="form-submit-btn">Send message</button>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; <span id="footer-year"></span> <span id="footer-name">Amal Bahlouri</span>. All rights reserved.</p>
+      <a href="#hero" class="footer-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Optimized bundle script (combined and deferred) -->
+  <script src="js/bundle.js" defer></script>
+</body>
+
+</html>
